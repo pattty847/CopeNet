@@ -1,6 +1,6 @@
 # CopeNet Feature Glossary
 
-This glossary is the detailed product tour for CopeNet. The main README stays focused on the product, installation, and the six canonical product images.
+This glossary is the detailed product tour for CopeNet. The main README stays short: what the product is and how to install it. The [tour](TOUR.md) has the screenshots.
 
 ## Operator workspace
 
